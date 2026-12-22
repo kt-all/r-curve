@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <title>Kimmel</title>
+  <defs>
+    <linearGradient id="blue" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#2375ff"/>
+      <stop offset="1" stop-color="#1244bb"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#blue)"/>
+  <path fill="#fff" d="M33 30h18v68H33zM56 59l24-29h22L75 63l28 35H80L56 68z"/>
+</svg>

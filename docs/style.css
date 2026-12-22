@@ -1,0 +1,55 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f6f7fa; color: #101c34; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+main { width: min(950px, 92%); margin: 0 auto; padding-bottom: 36px }
+header, .intro, .toolbar, .legend, .row, .brand, #export { display: flex; justify-content: space-between; align-items: center; gap: 10px }
+header { padding: 22px 0; border-bottom: 1px solid #dfe4ec }
+a, button { font: inherit; color: inherit; border: 0; cursor: pointer; background: none; text-decoration: none; font-weight: 550; font-size: 14px }
+a:hover, .entry button:hover { text-decoration: underline }
+.brand { font-size: 20px; font-weight: 700; letter-spacing: -.7px }
+.brand img { border-radius: 8px }
+.intro { margin: 32px 0 23px; align-items: end }
+h1 { margin: 0; font-size: clamp(36px, 5vw, 46px); letter-spacing: -.056em; line-height: 1.15 }
+p { margin: 8px 0 0; color: #516079 }
+#export { padding: 10px 16px; background: white; border: 1px solid #d9e0ea; border-radius: 9px; white-space: nowrap; flex-shrink: 0; box-shadow: 0 2px 3px #1f335309 }
+#export:hover { border-color: #8c9fbf }
+button:disabled { opacity: .56; cursor: default }
+.panel, .entry { padding: 26px 30px; border-radius: 19px }
+.panel { color: #f6f9ff; background: linear-gradient(120deg,#0d1d39,#0a1429); font-variant-numeric: tabular-nums; box-shadow: 0 6px 15px #101c3412 }
+.tabs { display: flex; border-radius: 9px; padding: 3px; background: #070f2199 }
+.tabs button { font-size: 13px; padding: 7px 13px; color: #b6c4df; border-radius: 7px }
+.tabs button[aria-pressed=true] { color: #fff; background: #283f64 }
+.tabs button:hover { color: white }
+#status, .legend { font-size: 13px; color: #adc1df }
+dl { display: grid; grid-template-columns: repeat(4,1fr); margin: 25px 0 13px; gap: 18px }
+dt { color: #afbfdb; font-size: 14px }
+dd { letter-spacing: -.04em; font-weight: 550; margin: 3px 0 0; font-size: clamp(21px,3vw,30px); line-height: 1.2; overflow-wrap: anywhere }
+#net { color: #7bbbff }
+#plot { height: clamp(190px,27vh,290px); position: relative; margin-bottom: 5px }
+#chart { width: 100%; height: 100%; overflow: visible }
+#index { position: absolute; inset: 0 6px 26px 0; width: auto; height: auto; margin: 0; opacity: 0; cursor: crosshair }
+#plot:focus-within { outline: 2px solid #70b6ff; outline-offset: 3px }
+.legend { flex-wrap: wrap; margin-top: 12px; border-top: 1px solid #ffffff20; padding-top: 15px }
+#detail { color: #e6efff }
+.entry { margin-top: 18px; border: 1px solid #dde3ee; background: white }
+label { font-size: 17px; font-weight: 600; letter-spacing: -.4px }
+.entry button { padding: 6px 0 6px 14px; color: #1b55c8 }
+#clear { color: #546580 }
+textarea { width: 100%; display: block; margin-top: 12px; padding: 13px; color: #192b47; background: #f7f9fd; border: 1px solid #d8e1ef; border-radius: 10px; font: 15px/1.6 ui-monospace, monospace; resize: vertical }
+:focus-visible { outline: 2px solid #3479fe; outline-offset: 3px }
+#hint, #error { font-size: 13px }
+#error:not(:empty) { margin-top: 9px; color: #a21d32 }
+@media (max-width: 650px) {
+  header { padding: 14px 0 }
+  .intro { margin: 22px 0 17px; position: relative }
+  #export { position: absolute; top: 0; right: 0; padding: 8px 12px }
+  .panel, .entry { padding: 18px 16px; border-radius: 15px }
+  dl { grid-template-columns: 1fr 1fr; margin-top: 19px; gap: 16px 10px }
+  dt, .tabs button, #status, .legend, .entry button { font-size: 12px }
+  .tabs button { padding: 7px 9px }
+  .toolbar, .row { flex-wrap: wrap }
+  .legend { gap: 5px }
+  .entry { padding-top: 12px }
+  textarea { font-size: 16px }
+  label { font-size: 15px }
+  .entry button { padding-left: 9px }
+}

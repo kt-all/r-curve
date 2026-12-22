@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Plot trading results in units of risk. Review the cumulative curve and drawdown in your browser.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>R Curve · Kimmel</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="https://github.com/kt-all"><img src="mark.svg" alt="" width="31" height="31">Kimmel</a>
+      <a href="https://github.com/kt-all/r-curve">View source <span aria-hidden="true">↗</span></a>
+    </header>
+    <div class="intro">
+      <div>
+        <h1>R Curve</h1>
+        <p>Review a series of trades in units of risk. One R is the amount you risked on a trade.</p>
+      </div>
+      <button id="export" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1v9m-4-4 4 4 4-4M2 10v4h12v-4"/></svg>Export CSV</button>
+    </div>
+    <section class="panel" aria-label="Results">
+      <div class="toolbar">
+        <div class="tabs" role="group" aria-label="Chart metric">
+          <button id="total" aria-pressed="true">Cumulative</button>
+          <button id="drawdown" aria-pressed="false">Drawdown</button>
+        </div>
+        <span id="status"></span>
+      </div>
+      <dl>
+        <div><dt>Net result</dt><dd id="net"></dd></div>
+        <div><dt>Max drawdown</dt><dd id="worst"></dd></div>
+        <div><dt>Win rate</dt><dd id="rate"></dd></div>
+        <div><dt>Avg. per trade</dt><dd id="mean"></dd></div>
+      </dl>
+      <div id="plot">
+        <svg id="chart" role="img" aria-label="Cumulative results"></svg>
+        <input id="index" type="range" min="0" step="1" aria-label="Inspect a trade">
+      </div>
+      <div class="legend"><span id="detail"></span><span id="counts"></span></div>
+    </section>
+    <section class="entry" aria-label="Trade data">
+      <div class="row"><label for="data">Trade results</label>
+        <div><button id="clear">Clear</button><button id="sample">Load example</button></div>
+      </div>
+      <textarea id="data" rows="3" maxlength="80000" spellcheck="false" autocorrect="off" autocomplete="off" aria-describedby="hint error" placeholder="Example: +2, -1, 0, +1.5"></textarea>
+      <div id="error" role="alert"></div>
+      <p id="hint">Paste one result per line or separate values with commas. Use a decimal point. Your entries stay in this tab.</p>
+    </section>
+    <noscript>Enable JavaScript to calculate results.</noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="258" viewBox="0 0 912 258">
+  <title>R Curve. A 30 trade example with an 11R net result and a 2.5R drawdown.</title>
+  <defs>
+    <linearGradient id="navy" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#102646"/><stop offset="1" stop-color="#091428"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#419dff" stop-opacity=".5"/><stop offset="1" stop-color="#459fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="912" height="258" rx="18" fill="url(#navy)"/>
+  <path d="M36 221H876M36 181H876M36 141H876M356 101H876M356 61H876" stroke="#90bcff" stroke-opacity=".14"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="34" y="65" font-weight="700" font-size="41" letter-spacing="-1.7" fill="#ffffff">R Curve</text>
+    <text x="36" y="99" font-size="18" fill="#bad5fa">30 trades · Sample data</text>
+    <text x="854" y="50" font-size="22" text-anchor="end" fill="#99ccff" font-weight="bold">+11R</text>
+    <text x="456" y="102" font-size="17" text-anchor="middle" fill="#ffb697">2.5R drawdown</text>
+  </g>
+  <polygon points="36,221 64,197 92,213 120,205 148,173 176,189 204,197 232,181 260,157 288,157 316,173 344,141 372,133 400,149 428,165 456,173 484,157 512,173 540,141 568,117 596,133 624,101 652,85 680,85 708,101 736,93 764,69 792,85 820,53 848,61 876,45 876,221" fill="url(#area)"/>
+  <polyline points="36,221 64,197 92,213 120,205 148,173 176,189 204,197 232,181 260,157 288,157 316,173 344,141 372,133 400,149 428,165 456,173 484,157 512,173 540,141 568,117 596,133 624,101 652,85 680,85 708,101 736,93 764,69 792,85 820,53 848,61 876,45" fill="none" stroke="#6ab1ff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="372,133 400,149 428,165 456,173" fill="none" stroke="#ffac85" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M372 133H456V173" stroke="#ffad8b" stroke-dasharray="4 4" fill="none"/>
+  <circle cx="456" cy="173" r="4.5" fill="#ffae8b"/>
+  <circle cx="876" cy="45" r="11" fill="#4889f0" opacity=".3"/>
+  <circle cx="876" cy="45" r="5.5" stroke="white" stroke-width="2" fill="#459fff"/>
+</svg>

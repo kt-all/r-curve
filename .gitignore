@@ -1,0 +1,33 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.sqlite*
+*.db
+id_rsa
+id_ed25519
+credentials.json
+service-account*.json
+*.log
+
+# Generated files and local state
+.DS_Store
+.vscode/
+.idea/
+.vercel/
+node_modules/
+coverage/
+dist/
+build/
+.next/
+.cache/
+.venv/
+__pycache__/
+*.tsbuildinfo
