@@ -35,6 +35,13 @@ export function review(text) {
   };
 }
 
+export function axisTicks(low, high) {
+  // Tick labels show at most four decimals, so leave at least 0.0001R between them.
+  const intervals = Math.min(4, Math.round((high - low) * unit));
+  if (!intervals) return [high];
+  return Array.from({ length: intervals + 1 }, (_, i) => high - (high - low) * i / intervals);
+}
+
 export function csv(points) {
   return ['Trade,Result (R),Cumulative (R),Drawdown (R)',
     ...points.slice(1).map(({ result, total, drawdown }, i) =>

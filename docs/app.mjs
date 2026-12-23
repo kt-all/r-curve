@@ -1,4 +1,4 @@
-import { csv, review } from './curve.mjs';
+import { axisTicks, csv, review } from './curve.mjs';
 
 const $ = id => document.getElementById(id);
 const example = '1.5, -1, 0.5, 2, -1, -0.5, 1, 1.5, 0, -1, 2, 0.5, -1, -1, -0.5, 1, -1, 2, 1.5, -1, 2, 1, 0, -1, 0.5, 1.5, -1, 2, -0.5, 1';
@@ -32,7 +32,7 @@ function draw() {
   let low = Math.min(...series), high = Math.max(...series);
   if (low === high) { low = -1; high = 1; }
   const height = chart.clientHeight - 42;
-  const labels = Array.from({length: 5}, (_, i) => high - (high - low) * i / 4);
+  const labels = axisTicks(low, high);
   const left = Math.max(...labels.map(v => r(v).length)) * 7.5 + 13;
   const width = chart.clientWidth - left - 9;
   const x = i => left + width * i / count;
